@@ -5,6 +5,8 @@
 
 🔗 **See it live:** open the chat on [tecnologiasantos.com](https://tecnologiasantos.com)
 
+![SantosBot answering visitors on tecnologiasantos.com](images/santosbot-website-chat.jpg)
+
 ## What it does
 SantosBot answers visitors' questions 24/7 using the company's own content.
 
