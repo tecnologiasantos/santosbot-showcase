@@ -5,6 +5,14 @@
 
 🔗 **See it live:** open the chat on [tecnologiasantos.com](https://tecnologiasantos.com)
 
+## 🎬 Meet Tecnologia Santos
+
+https://github.com/user-attachments/assets/2efcdd44-a8f3-4f2d-b3ac-f0915221ca1b
+
+*A quick introduction from Ronaldo's AI avatar, with English and Portuguese subtitles.*
+
+## SantosBot in action
+
 ![SantosBot answering visitors on tecnologiasantos.com](images/santosbot-website-chat.jpg)
 
 ## What it does
