@@ -13,7 +13,16 @@ https://github.com/user-attachments/assets/2efcdd44-a8f3-4f2d-b3ac-f0915221ca1b
 
 ## SantosBot in action
 
+A visitor asks a question and SantosBot answers from the company's own knowledge base:
+
+![SantosBot answering "What services does Tecnologia Santos offer?" on tecnologiasantos.com](images/santosbot-demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![SantosBot answering visitors on tecnologiasantos.com](images/santosbot-website-chat.jpg)
+
+</details>
 
 ## What it does
 SantosBot answers visitors' questions 24/7 using the company's own content.
